@@ -1,0 +1,44 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Auto-generated files
+*.Designer.cs
+*.Generated.cs
+*.g.cs
+*.g.i.cs
+*.cache
+*.ilk
+*.log
+*.tlog
+*.pdb
+*.obj
+
+# Visual Studio Code
+.vscode/
+
+# NuGet packages
+*.nupkg
+# The packages folder can be ignored because of Package Restore
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+# Uncomment if necessary
+#!**/packages/**/*.props
+#!**/packages/**/*.targets
+
+# DotCover
+*.dotCover
+
+# Rider
+.idea/
+
+# Test Results
+[Tt]est[Rr]esult*/

@@ -1,0 +1,71 @@
+﻿<Window x:Class="AutoLocalizer.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:AutoLocalizer"
+        mc:Ignorable="d"
+        Title="AutoLocalizer" Height="239.333" Width="363.138" 
+        Background="{DynamicResource WindowBackgroundBrush}">
+
+    <Window.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources/Styles/Main.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Window.Resources>
+
+
+    <Grid Margin="10">
+
+        <!-- Define 3 rows and 2 columns -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0" Grid.Column="0" VerticalAlignment="Center">Project Type:</Label>
+        <ComboBox Grid.Row="0" Grid.Column="1" x:Name="cmbProjectType" SelectedIndex="0" OpacityMask="#FF8F6A6A" Foreground="#FF151515" BorderBrush="#00BDBDBD" Background="{DynamicResource ButtonHoverBrush}">
+            <ComboBoxItem Content="WinForms"/>
+            <ComboBoxItem Content="WPF"/>
+        </ComboBox>
+
+        <Label Grid.Row="1" Grid.Column="0" Content="Project Path:"/>
+        <TextBox Grid.Column="1" Grid.Row="1" x:Name="txtProjectPath" Margin="0,10,0,0" />
+        <Button x:Name="btn_browse" Grid.Column="2" Grid.Row="1" Content="Browse..." Width="80" Margin="0 10 0 0"
+            Click="Browse_Click" BorderBrush="#00005A9E"/>
+
+        <Label Grid.Row="2" Grid.Column="0" Content="Language Tags:"/>
+        <TextBox Grid.Row="2" Grid.Column="1" x:Name="LanguageTags" Margin="0,10,0,0"/>
+        <ComboBox Grid.Row="2" Grid.Column="2" x:Name="cmbLangTags" SelectedIndex="0" Margin="0,10,0,0"
+                  SelectionChanged="cmbLangTags_SelectionChanged" Foreground="#FF040404">
+            <ComboBoxItem Content=""/>
+            <ComboBoxItem Content="en-US"/>
+            <ComboBoxItem Content="en-EN"/>
+            <ComboBoxItem Content="ru-RU"/>
+            <ComboBoxItem Content="ro-RO"/>
+            <ComboBoxItem Content="de-DE"/>
+            <ComboBoxItem Content="bg-BG"/>
+        </ComboBox>
+
+        <Button Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="3" x:Name="btn_generate"
+                Content="Generate" Width="100" Margin="0,10,0,0"
+                HorizontalAlignment="Center" Click="Generate_Click" BorderBrush="#00005A9E"/>
+
+        <Label Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="3" Name="lblNote">
+            <TextBlock Text="NOTE: If the variables do not have set name they will have an id assigned instead"
+               TextWrapping="Wrap"/>
+        </Label>
+
+    </Grid>
+</Window>

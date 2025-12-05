@@ -1,0 +1,60 @@
+﻿<Window x:Class="AutoLocalizer.testhell"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:AutoLocalizer"
+        mc:Ignorable="d"
+        Title="testhell" Height="600" Width="800">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <Grid Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Label variations -->
+            <Label Grid.Row="0" Grid.Column="0" x:Name="lblWithNameOnly"/>
+            <Label Grid.Row="0" Grid.Column="1" Content="Label with value only"/>
+            <Label Grid.Row="1" Grid.Column="0" x:Name="lblWithBoth" Content="Label with name &amp; value"/>
+            <Label Grid.Row="1" Grid.Column="1" Content="Label with neither"/>
+            <!-- blank for neither -->
+
+            <!-- Button variations -->
+            <Button Grid.Row="2" Grid.Column="0" x:Name="btnNameOnly"/>
+            <Button Grid.Row="2" Grid.Column="1" Content="Button with value only"/>
+            <Button Grid.Row="3" Grid.Column="0" x:Name="btnWithBoth" Content="Button with name &amp; value"/>
+            <Button Grid.Row="3" Grid.Column="1"/>
+
+            <!-- TextBox variations -->
+            <TextBox Grid.Row="4" Grid.Column="0" x:Name="txtNameOnly"/>
+            <TextBox Grid.Row="4" Grid.Column="1" Text="TextBox with value only"/>
+            <TextBox Grid.Row="5" Grid.Column="0" x:Name="txtWithBoth" Text="TextBox with name &amp; value"/>
+            <TextBox Grid.Row="5" Grid.Column="1"/>
+
+            <!-- CheckBox variations -->
+            <CheckBox Grid.Row="6" Grid.Column="0" x:Name="chkNameOnly"/>
+            <CheckBox Grid.Row="6" Grid.Column="1" Content="CheckBox with value only"/>
+            <CheckBox Grid.Row="7" Grid.Column="0" x:Name="chkWithBoth" Content="CheckBox with name &amp; value"/>
+            <CheckBox Grid.Row="7" Grid.Column="1"/>
+
+            <!-- ComboBox variations -->
+            <ComboBox Grid.Row="8" Grid.Column="0" x:Name="cmbNameOnly"/>
+            <ComboBox Grid.Row="8" Grid.Column="1">
+                <ComboBoxItem Content="Item 1"/>
+                <ComboBoxItem Content="Item 2"/>
+            </ComboBox>
+        </Grid>
+    </ScrollViewer>
+</Window>
